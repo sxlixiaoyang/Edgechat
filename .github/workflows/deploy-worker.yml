@@ -1,3 +1,4 @@
+# trigger workflow registration
 # 数字前缀随 Fork 继承，让部署入口在默认名称排序中靠前，无需逐仓设置置顶。
 name: 00 Deploy Worker
 on:
